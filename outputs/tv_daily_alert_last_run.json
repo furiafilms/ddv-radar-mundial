@@ -1,24 +1,29 @@
 {
   "version": "DDV_TV_ALERTAS_DIARIAS_V9_REVIEW_BLOCKS",
-  "ran_at": "2026-11-28T15:54:15.010062-03:00",
+  "ran_at": "2026-11-28T21:34:14.869328-03:00",
   "timezone": "America/Argentina/Buenos_Aires",
   "lookahead_hours": 168,
   "past_grace_minutes": 30,
   "include_review": true,
-  "window_start": "2026-11-28T15:24:15.010062-03:00",
-  "window_end": "2026-12-05T15:54:15.010062-03:00",
+  "window_start": "2026-11-28T21:04:14.869328-03:00",
+  "window_end": "2026-12-05T21:34:14.869328-03:00",
   "input_files_loaded": [
     "outputs/site_tv_cable_global.json",
     "outputs/site_tv_cable_global_filtered.json",
     "outputs/site_tv_cable_review.json"
   ],
-  "events_total": 6,
-  "events_due": 0,
+  "events_total": 10,
+  "events_due": 4,
   "confirmed_due": 0,
-  "review_due": 0,
+  "review_due": 4,
   "mail_sent": false,
   "mode": "normal",
-  "endpoint_response": "Sin emisiones futuras ni bloques a revisar; no corresponde enviar mail.",
+  "endpoint_response": "HTTP Error 403: Forbidden",
   "no_events_is_success": true,
-  "unsent": []
+  "unsent": [
+    "- REVISAR: Ciclo Cine Canal (á), 2017 — Canal á — 28/11/2026 22:00\n Motivo: La grilla informa Ciclo Cine Canal (á) pero no identifica la película. Requiere revisar fuente editorial.\n Fuente: AmericaTVGuide / Canal á — https://americatvguide.com/es/ar/channel/canal_a",
+    "- REVISAR: Ciclo Cine Canal (á), 2017 — Canal á — 29/11/2026 01:00\n Motivo: La grilla informa Ciclo Cine Canal (á) pero no identifica la película. Requiere revisar fuente editorial.\n Fuente: AmericaTVGuide / Canal á — https://americatvguide.com/es/ar/channel/canal_a",
+    "- REVISAR: Ciclo Cine Canal (á), 2017 — Canal á — 29/11/2026 04:00\n Motivo: La grilla informa Ciclo Cine Canal (á) pero no identifica la película. Requiere revisar fuente editorial.\n Fuente: AmericaTVGuide / Canal á — https://americatvguide.com/es/ar/channel/canal_a",
+    "- REVISAR: Ficcionarte — Canal á — 29/11/2026 22:00\n Motivo: La grilla informa Ficcionarte pero no identifica la película. Puede corresponder a una emisión DDV anunciada por DAC/Canal á; requiere revisar fuente editorial.\n Fuente: AmericaTVGuide / Canal á — https://americatvguide.com/es/ar/channel/canal_a"
+  ]
 }
