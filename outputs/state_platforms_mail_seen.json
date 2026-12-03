@@ -1,6 +1,6 @@
 {
   "version": "DDV_PLATFORM_MAIL_SEEN_V1",
-  "updated_at_utc": "2026-12-02T08:53:12.800496+00:00",
+  "updated_at_utc": "2026-12-03T13:17:15.088088+00:00",
   "items": {
     "b5371326f2ab1d974d97bfacf8a72cf00e6e0500": {
       "title": "El Martillo",
@@ -1028,18 +1028,18 @@
       "url": "https://www.themoviedb.org/movie/399615-ataud-blanco-el-juego-diabolico/watch?locale=IT",
       "vip_url": "https://danieldelavega.com.ar/vip/pelicula.php?id=ataud-blanco"
     },
-    "ddb2c906ae35f246d9b463271c8f125f9dbfd0a8": {
+    "2d595c007120e19a332e6566c789b9e0aeeeb2a5": {
       "title": "Ataúd Blanco",
-      "provider": "MIDNIGHT FACTORY Amazon Channel",
+      "provider": "Amazon Video",
       "region": "IT",
-      "type": "suscripción",
+      "type": "compra",
       "source": "TMDb Watch Providers",
       "url": "https://www.themoviedb.org/movie/399615-ataud-blanco-el-juego-diabolico/watch?locale=IT",
       "vip_url": "https://danieldelavega.com.ar/vip/pelicula.php?id=ataud-blanco"
     },
-    "804c7fe29393900b0b1e3c00ac824240b2ca020c": {
+    "ddb2c906ae35f246d9b463271c8f125f9dbfd0a8": {
       "title": "Ataúd Blanco",
-      "provider": "Timvision",
+      "provider": "MIDNIGHT FACTORY Amazon Channel",
       "region": "IT",
       "type": "suscripción",
       "source": "TMDb Watch Providers",
@@ -1069,6 +1069,15 @@
       "provider": "Amazon Video",
       "region": "IT",
       "type": "alquiler",
+      "source": "TMDb Watch Providers",
+      "url": "https://www.themoviedb.org/movie/289197-necrofobia/watch?locale=IT",
+      "vip_url": "https://danieldelavega.com.ar/vip/pelicula.php?id=necrofobia"
+    },
+    "991f7b1492545839ed20c297b3964b89c11c966f": {
+      "title": "Necrofobia",
+      "provider": "Amazon Video",
+      "region": "IT",
+      "type": "compra",
       "source": "TMDb Watch Providers",
       "url": "https://www.themoviedb.org/movie/289197-necrofobia/watch?locale=IT",
       "vip_url": "https://danieldelavega.com.ar/vip/pelicula.php?id=necrofobia"
@@ -2532,5 +2541,5 @@
       "vip_url": "https://danieldelavega.com.ar/vip/pelicula.php?id=soy-toxico"
     }
   },
-  "count": 281
+  "count": 282
 }
