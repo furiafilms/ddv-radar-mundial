@@ -1,24 +1,6 @@
 {
-  "generated_at": "2026-12-08T00:27:49Z",
-  "platforms": [
-    {
-      "slug": "soy-toxico",
-      "work_title": "Soy Tóxico",
-      "name": "Prime Video Free with Ads",
-      "provider_id": 365,
-      "watchmode_id": 1523904,
-      "region": "US",
-      "region_code": "US",
-      "country": "US",
-      "type": "gratis",
-      "raw_type": "free",
-      "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.12ba2346-3801-7670-3072-972e1817b581",
-      "source": "Watchmode",
-      "detected_at": "2026-12-08T00:27:54Z",
-      "fingerprint": "e6d645e4c7d0e42e0a04d62460899006b6339d23",
-      "identity_fingerprint": "03e4ef2de04ea1def6ee250b4cfabf25eec35ef9"
-    }
-  ],
+  "generated_at": "2026-12-08T22:19:35Z",
+  "platforms": [],
   "tv_cable": [],
   "tv_rejected": [],
   "bootstrap": {
