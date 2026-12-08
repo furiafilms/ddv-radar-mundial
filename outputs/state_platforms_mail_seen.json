@@ -1,6 +1,6 @@
 {
   "version": "DDV_PLATFORM_MAIL_SEEN_V1",
-  "updated_at_utc": "2026-12-06T19:14:27.736697+00:00",
+  "updated_at_utc": "2026-12-08T00:28:25.795855+00:00",
   "items": {
     "b5371326f2ab1d974d97bfacf8a72cf00e6e0500": {
       "title": "El Martillo",
@@ -425,15 +425,6 @@
       "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.12ba2346-3801-7670-3072-972e1817b581",
       "vip_url": "https://danieldelavega.com.ar/vip/pelicula.php?id=soy-toxico"
     },
-    "3c0a9b664b3f3c86322b87c0b4022f751f7d6564": {
-      "title": "Soy Tóxico",
-      "provider": "Amazon Freevee",
-      "region": "US",
-      "type": "gratis",
-      "source": "Watchmode",
-      "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.12ba2346-3801-7670-3072-972e1817b581",
-      "vip_url": "https://danieldelavega.com.ar/vip/pelicula.php?id=soy-toxico"
-    },
     "c569bbf1ac91b5ba0ffdfbcfea12d0f544751cd2": {
       "title": "Soy Tóxico",
       "provider": "Amazon MX Player",
@@ -610,6 +601,15 @@
       "provider": "Prime Video",
       "region": "US",
       "type": "suscripción",
+      "source": "Watchmode",
+      "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.12ba2346-3801-7670-3072-972e1817b581",
+      "vip_url": "https://danieldelavega.com.ar/vip/pelicula.php?id=soy-toxico"
+    },
+    "03e4ef2de04ea1def6ee250b4cfabf25eec35ef9": {
+      "title": "Soy Tóxico",
+      "provider": "Prime Video Free with Ads",
+      "region": "US",
+      "type": "gratis",
       "source": "Watchmode",
       "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.12ba2346-3801-7670-3072-972e1817b581",
       "vip_url": "https://danieldelavega.com.ar/vip/pelicula.php?id=soy-toxico"
