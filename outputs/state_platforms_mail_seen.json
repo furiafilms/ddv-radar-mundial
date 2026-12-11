@@ -1,6 +1,6 @@
 {
   "version": "DDV_PLATFORM_MAIL_SEEN_V1",
-  "updated_at_utc": "2026-12-10T01:26:33.554503+00:00",
+  "updated_at_utc": "2026-12-11T04:20:16.171591+00:00",
   "items": {
     "b5371326f2ab1d974d97bfacf8a72cf00e6e0500": {
       "title": "El Martillo",
@@ -227,11 +227,29 @@
       "url": "https://www.themoviedb.org/movie/35949-jennifer-s-shadow/watch?locale=US",
       "vip_url": "https://danieldelavega.com.ar/vip/pelicula.php?id=jennifers-shadow"
     },
+    "a8bb9cc67d46db7096ba1237b9e38451cdf03493": {
+      "title": "Jennifer’s Shadow",
+      "provider": "Amazon Prime Video",
+      "region": "US",
+      "type": "suscripción",
+      "source": "TMDb Watch Providers",
+      "url": "https://www.themoviedb.org/movie/35949-jennifer-s-shadow/watch?locale=US",
+      "vip_url": "https://danieldelavega.com.ar/vip/pelicula.php?id=jennifers-shadow"
+    },
     "515bb4c8e6f7469a340546980fbe57240099260a": {
       "title": "Jennifer’s Shadow",
       "provider": "Amazon Prime Video Free with Ads",
       "region": "US",
       "type": "gratis con publicidad",
+      "source": "TMDb Watch Providers",
+      "url": "https://www.themoviedb.org/movie/35949-jennifer-s-shadow/watch?locale=US",
+      "vip_url": "https://danieldelavega.com.ar/vip/pelicula.php?id=jennifers-shadow"
+    },
+    "33c8ddd4de8679e7242b7ec54ec6c052df5ba3db": {
+      "title": "Jennifer’s Shadow",
+      "provider": "Amazon Prime Video with Ads",
+      "region": "US",
+      "type": "suscripción",
       "source": "TMDb Watch Providers",
       "url": "https://www.themoviedb.org/movie/35949-jennifer-s-shadow/watch?locale=US",
       "vip_url": "https://danieldelavega.com.ar/vip/pelicula.php?id=jennifers-shadow"
@@ -2550,5 +2568,5 @@
       "vip_url": "https://danieldelavega.com.ar/vip/pelicula.php?id=soy-toxico"
     }
   },
-  "count": 283
+  "count": 285
 }
