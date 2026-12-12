@@ -1,39 +1,6 @@
 {
-  "generated_at": "2026-12-11T04:19:39Z",
-  "platforms": [
-    {
-      "slug": "jennifers-shadow",
-      "work_title": "Jennifer’s Shadow",
-      "name": "Amazon Prime Video",
-      "provider_id": 9,
-      "region": "US",
-      "region_code": "US",
-      "country": "US",
-      "type": "suscripción",
-      "raw_type": "flatrate",
-      "url": "https://www.themoviedb.org/movie/35949-jennifer-s-shadow/watch?locale=US",
-      "source": "TMDb Watch Providers",
-      "detected_at": "2026-12-11T04:19:46Z",
-      "fingerprint": "4dfd392bdc5e2b03d07689ae6444a1506e11fa0a",
-      "identity_fingerprint": "a8bb9cc67d46db7096ba1237b9e38451cdf03493"
-    },
-    {
-      "slug": "jennifers-shadow",
-      "work_title": "Jennifer’s Shadow",
-      "name": "Amazon Prime Video with Ads",
-      "provider_id": 2100,
-      "region": "US",
-      "region_code": "US",
-      "country": "US",
-      "type": "suscripción",
-      "raw_type": "flatrate",
-      "url": "https://www.themoviedb.org/movie/35949-jennifer-s-shadow/watch?locale=US",
-      "source": "TMDb Watch Providers",
-      "detected_at": "2026-12-11T04:19:46Z",
-      "fingerprint": "1be22223fd7004d8ff4d21285480ca73415c2864",
-      "identity_fingerprint": "33c8ddd4de8679e7242b7ec54ec6c052df5ba3db"
-    }
-  ],
+  "generated_at": "2026-12-12T04:06:13Z",
+  "platforms": [],
   "tv_cable": [],
   "tv_rejected": [],
   "bootstrap": {
