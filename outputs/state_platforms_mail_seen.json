@@ -1,6 +1,6 @@
 {
   "version": "DDV_PLATFORM_MAIL_SEEN_V1",
-  "updated_at_utc": "2026-12-15T08:33:03.582084+00:00",
+  "updated_at_utc": "2026-12-16T05:00:20.888551+00:00",
   "items": {
     "b5371326f2ab1d974d97bfacf8a72cf00e6e0500": {
       "title": "El Martillo",
@@ -892,6 +892,15 @@
       "source": "TMDb Watch Providers",
       "url": "https://www.themoviedb.org/movie/790409-el-ultimo-hereje/watch?locale=PE",
       "vip_url": "https://danieldelavega.com.ar/vip/pelicula.php?id=el-ultimo-hereje"
+    },
+    "c88a3e95d95ee92aff7a509cefd50566c1b83123": {
+      "title": "Soy Tóxico",
+      "provider": "Cindie Amazon Channel",
+      "region": "PE",
+      "type": "suscripción",
+      "source": "TMDb Watch Providers",
+      "url": "https://www.themoviedb.org/movie/567691-soy-toxico/watch?locale=PE",
+      "vip_url": "https://danieldelavega.com.ar/vip/pelicula.php?id=soy-toxico"
     },
     "c4438950f178d39035ac1820361864583c2d59ad": {
       "title": "Soy Tóxico",
@@ -2414,6 +2423,42 @@
       "url": "https://www.themoviedb.org/movie/567691-soy-toxico/watch?locale=SE",
       "vip_url": "https://danieldelavega.com.ar/vip/pelicula.php?id=soy-toxico"
     },
+    "cd6a172446e221ef18b2092e934b90a5dd174823": {
+      "title": "Soy Tóxico",
+      "provider": "Cindie Amazon Channel",
+      "region": "CR",
+      "type": "suscripción",
+      "source": "TMDb Watch Providers",
+      "url": "https://www.themoviedb.org/movie/567691-soy-toxico/watch?locale=CR",
+      "vip_url": "https://danieldelavega.com.ar/vip/pelicula.php?id=soy-toxico"
+    },
+    "985cc617c43a6319632e435f113f002c4691e6ca": {
+      "title": "Soy Tóxico",
+      "provider": "Cindie Amazon Channel",
+      "region": "DO",
+      "type": "suscripción",
+      "source": "TMDb Watch Providers",
+      "url": "https://www.themoviedb.org/movie/567691-soy-toxico/watch?locale=DO",
+      "vip_url": "https://danieldelavega.com.ar/vip/pelicula.php?id=soy-toxico"
+    },
+    "0b6f71a9e8d69a7e1aafe0ec6c01e59945f6a70b": {
+      "title": "Soy Tóxico",
+      "provider": "Cindie Amazon Channel",
+      "region": "GT",
+      "type": "suscripción",
+      "source": "TMDb Watch Providers",
+      "url": "https://www.themoviedb.org/movie/567691-soy-toxico/watch?locale=GT",
+      "vip_url": "https://danieldelavega.com.ar/vip/pelicula.php?id=soy-toxico"
+    },
+    "a740780ddd92a91242c9f524e8f2fc8ed9c34567": {
+      "title": "Soy Tóxico",
+      "provider": "Cindie Amazon Channel",
+      "region": "PY",
+      "type": "suscripción",
+      "source": "TMDb Watch Providers",
+      "url": "https://www.themoviedb.org/movie/567691-soy-toxico/watch?locale=PY",
+      "vip_url": "https://danieldelavega.com.ar/vip/pelicula.php?id=soy-toxico"
+    },
     "9ba1a7f4d591a2c192b6957365a0351feacff206": {
       "title": "Soy Tóxico",
       "provider": "Elisa Viihde",
@@ -2430,6 +2475,15 @@
       "type": "suscripción",
       "source": "TMDb Watch Providers",
       "url": "https://www.themoviedb.org/movie/567691-soy-toxico/watch?locale=BE",
+      "vip_url": "https://danieldelavega.com.ar/vip/pelicula.php?id=soy-toxico"
+    },
+    "75219f2b68b2cdfb3c3227e2e06cd128e4466673": {
+      "title": "Soy Tóxico",
+      "provider": "FEAR Amazon Channel",
+      "region": "FI",
+      "type": "suscripción",
+      "source": "TMDb Watch Providers",
+      "url": "https://www.themoviedb.org/movie/567691-soy-toxico/watch?locale=FI",
       "vip_url": "https://danieldelavega.com.ar/vip/pelicula.php?id=soy-toxico"
     },
     "05e7f8c257202f3054b67c977e5db0b78831a0e1": {
@@ -2568,5 +2622,5 @@
       "vip_url": "https://danieldelavega.com.ar/vip/pelicula.php?id=soy-toxico"
     }
   },
-  "count": 285
+  "count": 291
 }
