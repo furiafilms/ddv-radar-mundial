@@ -1,6 +1,6 @@
 {
   "version": "DDV_PLATFORM_MAIL_SEEN_V1",
-  "updated_at_utc": "2026-12-21T20:11:15.709586+00:00",
+  "updated_at_utc": "2026-12-22T17:57:05.507437+00:00",
   "items": {
     "b5371326f2ab1d974d97bfacf8a72cf00e6e0500": {
       "title": "El Martillo",
@@ -295,6 +295,15 @@
       "provider": "Fawesome",
       "region": "US",
       "type": "gratis",
+      "source": "TMDb Watch Providers",
+      "url": "https://www.themoviedb.org/movie/35949-jennifer-s-shadow/watch?locale=US",
+      "vip_url": "https://danieldelavega.com.ar/vip/pelicula.php?id=jennifers-shadow"
+    },
+    "55d312540d71b8effd7036ea1e97b778b232c9c2": {
+      "title": "Jennifer’s Shadow",
+      "provider": "Fawesome",
+      "region": "US",
+      "type": "gratis con publicidad",
       "source": "TMDb Watch Providers",
       "url": "https://www.themoviedb.org/movie/35949-jennifer-s-shadow/watch?locale=US",
       "vip_url": "https://danieldelavega.com.ar/vip/pelicula.php?id=jennifers-shadow"
@@ -2613,5 +2622,5 @@
       "vip_url": "https://danieldelavega.com.ar/vip/pelicula.php?id=soy-toxico"
     }
   },
-  "count": 290
+  "count": 291
 }
