@@ -1,23 +1,6 @@
 {
-  "generated_at": "2026-12-22T17:56:28Z",
-  "platforms": [
-    {
-      "slug": "jennifers-shadow",
-      "work_title": "Jennifer’s Shadow",
-      "name": "Fawesome",
-      "provider_id": 2409,
-      "region": "US",
-      "region_code": "US",
-      "country": "US",
-      "type": "gratis con publicidad",
-      "raw_type": "ads",
-      "url": "https://www.themoviedb.org/movie/35949-jennifer-s-shadow/watch?locale=US",
-      "source": "TMDb Watch Providers",
-      "detected_at": "2026-12-22T17:56:35Z",
-      "fingerprint": "40c8a83fca26037fc1b9eca9d1973c441f944edb",
-      "identity_fingerprint": "55d312540d71b8effd7036ea1e97b778b232c9c2"
-    }
-  ],
+  "generated_at": "2026-12-23T17:52:05Z",
+  "platforms": [],
   "tv_cable": [],
   "tv_rejected": [],
   "bootstrap": {
