@@ -1,14 +1,33 @@
 {
   "version": "DDV_TV_CAMBIOS_MAIL_SITE_V8_NO_REPETIR",
-  "ran_at": "2026-12-23T17:52:32.911162+00:00",
+  "ran_at": "2026-12-24T17:40:51.604933+00:00",
   "changes_detected": true,
   "mail_sent": false,
   "future_count": 0,
   "historic_count": 6,
-  "platform_added_count": 0,
+  "platform_added_count": 2,
   "platform_removed_count": 1,
-  "platform_change_count": 1,
-  "platform_added_sample": [],
+  "platform_change_count": 3,
+  "platform_added_sample": [
+    {
+      "title": "Jennifer’s Shadow",
+      "provider": "Tubi TV",
+      "region": "US",
+      "type": "gratis con publicidad",
+      "source": "TMDb Watch Providers",
+      "url": "https://www.themoviedb.org/movie/35949-jennifer-s-shadow/watch?locale=US",
+      "vip_url": "https://danieldelavega.com.ar/vip/pelicula.php?id=jennifers-shadow"
+    },
+    {
+      "title": "Jennifer’s Shadow",
+      "provider": "Tubi TV",
+      "region": "CA",
+      "type": "gratis con publicidad",
+      "source": "TMDb Watch Providers",
+      "url": "https://www.themoviedb.org/movie/35949-jennifer-s-shadow/watch?locale=CA",
+      "vip_url": "https://danieldelavega.com.ar/vip/pelicula.php?id=jennifers-shadow"
+    }
+  ],
   "platform_removed_sample": [
     {
       "title": "Jennifer’s Shadow",
@@ -23,19 +42,19 @@
   "platform_meta": {
     "source": "TMDb Watch Providers + Watchmode",
     "version": "v212-radar-platforms-tmdb-watchmode-failsafe-baseline",
-    "generated_at": "2026-12-23T17:52:15Z",
-    "items_count": 290,
+    "generated_at": "2026-12-24T17:40:36Z",
+    "items_count": 292,
     "titles_with_current": 9,
     "titles_without_current": 4,
     "platform_mail_state_loaded": true,
     "platform_mail_state_bootstrap": false,
     "platform_mail_state_previous_count": 291,
-    "platform_mail_state_current_count": 290
+    "platform_mail_state_current_count": 292
   },
   "platform_mail_state_bootstrap": false,
   "platform_mail_state": {
     "version": "DDV_PLATFORM_MAIL_SEEN_V1",
-    "updated_at_utc": "2026-12-23T17:52:32.916455+00:00",
+    "updated_at_utc": "2026-12-24T17:40:51.608410+00:00",
     "items": {
       "b5371326f2ab1d974d97bfacf8a72cf00e6e0500": {
         "title": "El Martillo",
@@ -337,6 +356,15 @@
       "b6ee880f27a753fd8196d38d8f7858f11c6ab05a": {
         "title": "Jennifer’s Shadow",
         "provider": "Plex",
+        "region": "US",
+        "type": "gratis con publicidad",
+        "source": "TMDb Watch Providers",
+        "url": "https://www.themoviedb.org/movie/35949-jennifer-s-shadow/watch?locale=US",
+        "vip_url": "https://danieldelavega.com.ar/vip/pelicula.php?id=jennifers-shadow"
+      },
+      "358a2258cc7d66048b208fe20c821c5a6fd40942": {
+        "title": "Jennifer’s Shadow",
+        "provider": "Tubi TV",
         "region": "US",
         "type": "gratis con publicidad",
         "source": "TMDb Watch Providers",
@@ -1165,6 +1193,15 @@
       "01b2c0a828848d63cc2a366583deec62f213b454": {
         "title": "Jennifer’s Shadow",
         "provider": "Plex",
+        "region": "CA",
+        "type": "gratis con publicidad",
+        "source": "TMDb Watch Providers",
+        "url": "https://www.themoviedb.org/movie/35949-jennifer-s-shadow/watch?locale=CA",
+        "vip_url": "https://danieldelavega.com.ar/vip/pelicula.php?id=jennifers-shadow"
+      },
+      "6a969680531d92edab42ac34e635c295706ea496": {
+        "title": "Jennifer’s Shadow",
+        "provider": "Tubi TV",
         "region": "CA",
         "type": "gratis con publicidad",
         "source": "TMDb Watch Providers",
@@ -2648,7 +2685,7 @@
         "vip_url": "https://danieldelavega.com.ar/vip/pelicula.php?id=soy-toxico"
       }
     },
-    "count": 290
+    "count": 292
   },
   "changed_files": [
     "outputs/state_platforms_seen.json",
@@ -2656,19 +2693,19 @@
   ],
   "mail_format": "platforms_pro_v8_no_repetir",
   "tv_meta": {
-    "generated_at_utc": "2026-12-23T17:52:32Z",
+    "generated_at_utc": "2026-12-24T17:40:51Z",
     "hits_total": 6,
     "review_total": 0,
     "source": "DDV Radar Cambios v205 + fuentes XMLTV/EPG.PW + registros oficiales verificados",
     "version": "v212-tv-cable-epgpw-official-sources"
   },
   "endpoint_configured": true,
-  "subject": "DDV Radar — Plataformas: +0 / -1 cambios",
-  "body_length": 2577,
+  "subject": "DDV Radar — Plataformas: +2 / -1 cambios",
+  "body_length": 2766,
   "endpoint_http_status": null,
   "endpoint_content_type": "",
   "endpoint_raw_prefix": "",
   "endpoint_error": "HTTP Error 403: Forbidden",
   "mail_blocked_by_security_challenge": false,
-  "payload_bytes": 2921
+  "payload_bytes": 3126
 }
