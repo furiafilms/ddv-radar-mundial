@@ -1,6 +1,6 @@
 {
   "version": "DDV_PLATFORM_MAIL_SEEN_V1",
-  "updated_at_utc": "2026-12-22T17:57:05.507437+00:00",
+  "updated_at_utc": "2026-12-27T17:20:51.420311+00:00",
   "items": {
     "b5371326f2ab1d974d97bfacf8a72cf00e6e0500": {
       "title": "El Martillo",
@@ -290,15 +290,6 @@
       "url": "https://www.themoviedb.org/movie/35949-jennifer-s-shadow/watch?locale=US",
       "vip_url": "https://danieldelavega.com.ar/vip/pelicula.php?id=jennifers-shadow"
     },
-    "20d3cebe6513d60d4d9b5b227cfb2c78b63ec248": {
-      "title": "Jennifer’s Shadow",
-      "provider": "Fawesome",
-      "region": "US",
-      "type": "gratis",
-      "source": "TMDb Watch Providers",
-      "url": "https://www.themoviedb.org/movie/35949-jennifer-s-shadow/watch?locale=US",
-      "vip_url": "https://danieldelavega.com.ar/vip/pelicula.php?id=jennifers-shadow"
-    },
     "55d312540d71b8effd7036ea1e97b778b232c9c2": {
       "title": "Jennifer’s Shadow",
       "provider": "Fawesome",
@@ -311,6 +302,15 @@
     "b6ee880f27a753fd8196d38d8f7858f11c6ab05a": {
       "title": "Jennifer’s Shadow",
       "provider": "Plex",
+      "region": "US",
+      "type": "gratis con publicidad",
+      "source": "TMDb Watch Providers",
+      "url": "https://www.themoviedb.org/movie/35949-jennifer-s-shadow/watch?locale=US",
+      "vip_url": "https://danieldelavega.com.ar/vip/pelicula.php?id=jennifers-shadow"
+    },
+    "358a2258cc7d66048b208fe20c821c5a6fd40942": {
+      "title": "Jennifer’s Shadow",
+      "provider": "Tubi TV",
       "region": "US",
       "type": "gratis con publicidad",
       "source": "TMDb Watch Providers",
@@ -1139,6 +1139,15 @@
     "01b2c0a828848d63cc2a366583deec62f213b454": {
       "title": "Jennifer’s Shadow",
       "provider": "Plex",
+      "region": "CA",
+      "type": "gratis con publicidad",
+      "source": "TMDb Watch Providers",
+      "url": "https://www.themoviedb.org/movie/35949-jennifer-s-shadow/watch?locale=CA",
+      "vip_url": "https://danieldelavega.com.ar/vip/pelicula.php?id=jennifers-shadow"
+    },
+    "6a969680531d92edab42ac34e635c295706ea496": {
+      "title": "Jennifer’s Shadow",
+      "provider": "Tubi TV",
       "region": "CA",
       "type": "gratis con publicidad",
       "source": "TMDb Watch Providers",
@@ -2622,5 +2631,5 @@
       "vip_url": "https://danieldelavega.com.ar/vip/pelicula.php?id=soy-toxico"
     }
   },
-  "count": 291
+  "count": 292
 }
