@@ -1,12 +1,12 @@
 {
   "version": "DDV_TV_ALERTAS_DIARIAS_V9_REVIEW_BLOCKS",
-  "ran_at": "2026-12-26T23:26:55.847222-03:00",
+  "ran_at": "2026-12-26T23:32:18.589105-03:00",
   "timezone": "America/Argentina/Buenos_Aires",
-  "lookahead_hours": 36,
+  "lookahead_hours": 168,
   "past_grace_minutes": 30,
   "include_review": true,
-  "window_start": "2026-12-26T22:56:55.847222-03:00",
-  "window_end": "2026-12-28T11:26:55.847222-03:00",
+  "window_start": "2026-12-26T23:02:18.589105-03:00",
+  "window_end": "2027-01-02T23:32:18.589105-03:00",
   "input_files_loaded": [
     "outputs/site_tv_cable_global.json",
     "outputs/site_tv_cable_global_filtered.json",
