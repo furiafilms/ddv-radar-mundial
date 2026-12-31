@@ -1,6 +1,39 @@
 {
-  "generated_at": "2026-12-30T23:03:41Z",
-  "platforms": [],
+  "generated_at": "2026-12-31T18:38:29Z",
+  "platforms": [
+    {
+      "slug": "los-ojos-del-abismo",
+      "work_title": "Los Ojos del Abismo",
+      "name": "Amazon Prime Video",
+      "provider_id": 119,
+      "region": "GG",
+      "region_code": "GG",
+      "country": "GG",
+      "type": "suscripción",
+      "raw_type": "flatrate",
+      "url": "https://www.themoviedb.org/movie/1288316-los-ojos-del-abismo/watch?locale=GG",
+      "source": "TMDb Watch Providers",
+      "detected_at": "2026-12-31T18:38:35Z",
+      "fingerprint": "03ce44bef77653b4e78e8ba55131906463c79e8d",
+      "identity_fingerprint": "bdd43bb3dcb6b4bfde85807e3ce6cc9980913343"
+    },
+    {
+      "slug": "los-ojos-del-abismo",
+      "work_title": "Los Ojos del Abismo",
+      "name": "Amazon Prime Video",
+      "provider_id": 119,
+      "region": "IE",
+      "region_code": "IE",
+      "country": "IE",
+      "type": "suscripción",
+      "raw_type": "flatrate",
+      "url": "https://www.themoviedb.org/movie/1288316-los-ojos-del-abismo/watch?locale=IE",
+      "source": "TMDb Watch Providers",
+      "detected_at": "2026-12-31T18:38:35Z",
+      "fingerprint": "e629624b2f78490e71ffbf1b64abd0fa321f585f",
+      "identity_fingerprint": "94560d568971b63e742a7726ec6748caddef1bab"
+    }
+  ],
   "tv_cable": [],
   "tv_rejected": [],
   "bootstrap": {

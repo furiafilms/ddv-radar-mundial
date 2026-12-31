@@ -1,31 +1,50 @@
 {
   "version": "DDV_TV_CAMBIOS_MAIL_SITE_V8_NO_REPETIR",
-  "ran_at": "2026-12-30T23:04:19.072485+00:00",
+  "ran_at": "2026-12-31T18:38:57.367083+00:00",
   "changes_detected": true,
   "mail_sent": false,
   "future_count": 0,
   "historic_count": 6,
-  "platform_added_count": 0,
+  "platform_added_count": 2,
   "platform_removed_count": 0,
-  "platform_change_count": 0,
-  "platform_added_sample": [],
+  "platform_change_count": 2,
+  "platform_added_sample": [
+    {
+      "title": "Los Ojos del Abismo",
+      "provider": "Amazon Prime Video",
+      "region": "GG",
+      "type": "suscripción",
+      "source": "TMDb Watch Providers",
+      "url": "https://www.themoviedb.org/movie/1288316-los-ojos-del-abismo/watch?locale=GG",
+      "vip_url": "https://danieldelavega.com.ar/vip/pelicula.php?id=los-ojos-del-abismo"
+    },
+    {
+      "title": "Los Ojos del Abismo",
+      "provider": "Amazon Prime Video",
+      "region": "IE",
+      "type": "suscripción",
+      "source": "TMDb Watch Providers",
+      "url": "https://www.themoviedb.org/movie/1288316-los-ojos-del-abismo/watch?locale=IE",
+      "vip_url": "https://danieldelavega.com.ar/vip/pelicula.php?id=los-ojos-del-abismo"
+    }
+  ],
   "platform_removed_sample": [],
   "platform_meta": {
     "source": "TMDb Watch Providers + Watchmode",
     "version": "v212-radar-platforms-tmdb-watchmode-failsafe-baseline",
-    "generated_at": "2026-12-30T23:03:53Z",
-    "items_count": 292,
+    "generated_at": "2026-12-31T18:38:37Z",
+    "items_count": 294,
     "titles_with_current": 9,
     "titles_without_current": 4,
     "platform_mail_state_loaded": true,
     "platform_mail_state_bootstrap": false,
     "platform_mail_state_previous_count": 292,
-    "platform_mail_state_current_count": 292
+    "platform_mail_state_current_count": 294
   },
   "platform_mail_state_bootstrap": false,
   "platform_mail_state": {
     "version": "DDV_PLATFORM_MAIL_SEEN_V1",
-    "updated_at_utc": "2026-12-30T23:04:19.077800+00:00",
+    "updated_at_utc": "2026-12-31T18:38:57.370739+00:00",
     "items": {
       "b5371326f2ab1d974d97bfacf8a72cf00e6e0500": {
         "title": "El Martillo",
@@ -1710,6 +1729,24 @@
         "url": "https://www.themoviedb.org/movie/1288316-los-ojos-del-abismo/watch?locale=BE",
         "vip_url": "https://danieldelavega.com.ar/vip/pelicula.php?id=los-ojos-del-abismo"
       },
+      "bdd43bb3dcb6b4bfde85807e3ce6cc9980913343": {
+        "title": "Los Ojos del Abismo",
+        "provider": "Amazon Prime Video",
+        "region": "GG",
+        "type": "suscripción",
+        "source": "TMDb Watch Providers",
+        "url": "https://www.themoviedb.org/movie/1288316-los-ojos-del-abismo/watch?locale=GG",
+        "vip_url": "https://danieldelavega.com.ar/vip/pelicula.php?id=los-ojos-del-abismo"
+      },
+      "94560d568971b63e742a7726ec6748caddef1bab": {
+        "title": "Los Ojos del Abismo",
+        "provider": "Amazon Prime Video",
+        "region": "IE",
+        "type": "suscripción",
+        "source": "TMDb Watch Providers",
+        "url": "https://www.themoviedb.org/movie/1288316-los-ojos-del-abismo/watch?locale=IE",
+        "vip_url": "https://danieldelavega.com.ar/vip/pelicula.php?id=los-ojos-del-abismo"
+      },
       "8e00ca604acc4aef9eff969f818f4b59c963c4f9": {
         "title": "Los Ojos del Abismo",
         "provider": "Amazon Prime Video",
@@ -2656,7 +2693,7 @@
         "vip_url": "https://danieldelavega.com.ar/vip/pelicula.php?id=soy-toxico"
       }
     },
-    "count": 292
+    "count": 294
   },
   "changed_files": [
     "outputs/state_platforms_seen.json",
@@ -2664,12 +2701,19 @@
   ],
   "mail_format": "platforms_pro_v8_no_repetir",
   "tv_meta": {
-    "generated_at_utc": "2026-12-30T23:04:18Z",
+    "generated_at_utc": "2026-12-31T18:38:57Z",
     "hits_total": 6,
     "review_total": 0,
     "source": "DDV Radar Cambios v205 + fuentes XMLTV/EPG.PW + registros oficiales verificados",
     "version": "v212-tv-cable-epgpw-official-sources"
   },
-  "reason": "Sin cambios accionables: no hay altas/bajas reales de plataformas ni emisiones futuras.",
-  "no_actionable_changes_is_success": true
+  "endpoint_configured": true,
+  "subject": "DDV Radar — Plataformas: +2 / -0 cambios",
+  "body_length": 2678,
+  "endpoint_http_status": null,
+  "endpoint_content_type": "",
+  "endpoint_raw_prefix": "",
+  "endpoint_error": "HTTP Error 403: Forbidden",
+  "mail_blocked_by_security_challenge": false,
+  "payload_bytes": 3025
 }
