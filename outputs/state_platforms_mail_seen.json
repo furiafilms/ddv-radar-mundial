@@ -1,6 +1,6 @@
 {
   "version": "DDV_PLATFORM_MAIL_SEEN_V1",
-  "updated_at_utc": "2026-12-30T23:04:19.077800+00:00",
+  "updated_at_utc": "2027-01-01T18:49:59.880184+00:00",
   "items": {
     "b5371326f2ab1d974d97bfacf8a72cf00e6e0500": {
       "title": "El Martillo",
@@ -1685,6 +1685,24 @@
       "url": "https://www.themoviedb.org/movie/1288316-los-ojos-del-abismo/watch?locale=BE",
       "vip_url": "https://danieldelavega.com.ar/vip/pelicula.php?id=los-ojos-del-abismo"
     },
+    "bdd43bb3dcb6b4bfde85807e3ce6cc9980913343": {
+      "title": "Los Ojos del Abismo",
+      "provider": "Amazon Prime Video",
+      "region": "GG",
+      "type": "suscripción",
+      "source": "TMDb Watch Providers",
+      "url": "https://www.themoviedb.org/movie/1288316-los-ojos-del-abismo/watch?locale=GG",
+      "vip_url": "https://danieldelavega.com.ar/vip/pelicula.php?id=los-ojos-del-abismo"
+    },
+    "94560d568971b63e742a7726ec6748caddef1bab": {
+      "title": "Los Ojos del Abismo",
+      "provider": "Amazon Prime Video",
+      "region": "IE",
+      "type": "suscripción",
+      "source": "TMDb Watch Providers",
+      "url": "https://www.themoviedb.org/movie/1288316-los-ojos-del-abismo/watch?locale=IE",
+      "vip_url": "https://danieldelavega.com.ar/vip/pelicula.php?id=los-ojos-del-abismo"
+    },
     "8e00ca604acc4aef9eff969f818f4b59c963c4f9": {
       "title": "Los Ojos del Abismo",
       "provider": "Amazon Prime Video",
@@ -2631,5 +2649,5 @@
       "vip_url": "https://danieldelavega.com.ar/vip/pelicula.php?id=soy-toxico"
     }
   },
-  "count": 292
+  "count": 294
 }
